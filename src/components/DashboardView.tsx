@@ -19,6 +19,7 @@ import {
   SYLLABUS_UNITS,
 } from '../data/syllabus';
 import { StudyProgress, UnitId } from '../types/exam';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface DashboardViewProps {
   progress: StudyProgress;
@@ -146,6 +147,7 @@ export function DashboardView({
                 </span>
               </button>
             )}
+            <PWAInstallButton />
           </div>
         </div>
 

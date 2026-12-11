@@ -1,8 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
 import { useState } from 'react';
 import { CbtMockView } from './components/CbtMockView';
 import { DashboardView } from './components/DashboardView';
@@ -10,6 +5,8 @@ import { Header } from './components/Header';
 import { LabToolsView } from './components/LabToolsView';
 import { McqBankView, McqSmartFilter } from './components/McqBankView';
 import { NotesView } from './components/NotesView';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { useStudyProgress } from './hooks/useStudyProgress';
 import { NavTab, UnitId } from './types/exam';
 
@@ -119,11 +116,22 @@ export default function App() {
       </main>
 
       <footer className="border-t border-slate-200 bg-white mt-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-          <p>BTSC Lab Assistant (CSE &amp; IT) Preparation Portal · All 10 Official Syllabus Units + General Studies</p>
-          <p>Progress saved locally in browser storage</p>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-slate-500">
+          <div className="space-y-1">
+            <p className="font-medium text-slate-700">
+              BTSC Lab Assistant (CSE &amp; IT) Preparation Portal · All 10 Official Syllabus Units + General Studies
+            </p>
+            <p>
+              Unofficial independent study workbench — not affiliated with BTSC or Govt. of Bihar. All progress stays privately on your device and works offline.
+            </p>
+          </div>
+          <div className="shrink-0">
+            <PWAInstallButton variant="compact" />
+          </div>
         </div>
       </footer>
+
+      <OfflineIndicator />
     </div>
   );
 }

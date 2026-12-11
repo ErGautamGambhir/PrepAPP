@@ -1,7 +1,6 @@
 import { StudyWeek, SyllabusUnit } from '../types/exam';
 
-export const OFFICIAL_PDF_URL =
-  '/assets/aistudio/Computer_Science_and_Engineering_or_Information_Technology_7a67836c.pdf';
+export const OFFICIAL_PDF_URL = '/syllabus/btsc-cse-syllabus.pdf';
 
 export const EXAM_SPECS = [
   { label: 'Mode & Format', value: 'Online CBT · 100 MCQs' },

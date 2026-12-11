@@ -1,6 +1,7 @@
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { NavTab } from '../types/exam';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface HeaderProps {
   activeTab: NavTab;
@@ -104,7 +105,7 @@ export function Header({ activeTab, onSelectTab, onStartQuickMock }: HeaderProps
               </button>
             );
           })}
-          <div className="pt-2">
+          <div className="pt-2 space-y-2">
             <button
               type="button"
               onClick={() => {
@@ -115,6 +116,7 @@ export function Header({ activeTab, onSelectTab, onStartQuickMock }: HeaderProps
             >
               Start 100-Q Mock
             </button>
+            <PWAInstallButton variant="fullWidth" />
           </div>
         </div>
       )}

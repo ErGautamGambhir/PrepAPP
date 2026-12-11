@@ -1,6 +1,0 @@
-{
-  "name": "BTSC Lab Assistant CSE Prep",
-  "description": "Complete hardcore preparation portal for the Bihar Technical Service Commission (BTSC) Lab Assistant Computer Science & IT exam with full syllabus notes, 330+ MCQs, 100-question CBT mock simulator, 8-week study plan, and interactive CS lab tools.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
