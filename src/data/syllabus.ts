@@ -1,0 +1,263 @@
+import { StudyWeek, SyllabusUnit } from '../types/exam';
+
+export const OFFICIAL_PDF_URL =
+  '/assets/aistudio/Computer_Science_and_Engineering_or_Information_Technology_7a67836c.pdf';
+
+export const EXAM_SPECS = [
+  { label: 'Mode & Format', value: 'Online CBT · 100 MCQs' },
+  { label: 'Duration', value: '120 Minutes (2 Hours)' },
+  { label: 'Marking Scheme', value: '+1 Correct · -0.25 Wrong' },
+  { label: 'Merit Weightage', value: '75% CBT · 25% Work Exp.' },
+];
+
+export const SYLLABUS_UNITS: SyllabusUnit[] = [
+  {
+    id: 'unit-1',
+    number: '01',
+    title: 'Basics of Computer Science',
+    shortTitle: 'Computer Basics',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'High Yield · 7–9 Qs',
+    officialTopics: [
+      'CPU, Memory (RAM, ROM), Storage (HDD, SSD), I/O Devices',
+      'Number Systems: Binary, Octal, Hexadecimal & Conversions',
+      'Binary Arithmetic & 1s/2s Complements',
+    ],
+    summary: 'Hardware architecture, memory hierarchy, I/O peripherals, and base conversions.',
+  },
+  {
+    id: 'unit-2',
+    number: '02',
+    title: 'Operating Systems',
+    shortTitle: 'Operating Systems',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'High Yield · 8–10 Qs',
+    officialTopics: [
+      'Types of OS: Batch, Multiprogramming, Real-Time, Distributed',
+      'Process Scheduling (FCFS, SJF, Round Robin), Threads, Sync & Deadlocks',
+      'Memory Management: Paging, Segmentation, Virtual Memory',
+    ],
+    summary: 'CPU scheduling algorithms, deadlock conditions, synchronization, and paging.',
+  },
+  {
+    id: 'unit-3',
+    number: '03',
+    title: 'Data Structures & Algorithms',
+    shortTitle: 'DSA',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'High Yield · 8–10 Qs',
+    officialTopics: [
+      'Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Hash Tables',
+      'Sorting: Quick Sort, Merge Sort, Bubble Sort',
+      'Searching: Linear Search, Binary Search & Big-O Time Complexity',
+    ],
+    summary: 'Core linear/non-linear data structures, traversals, sorting, and Big-O bounds.',
+  },
+  {
+    id: 'unit-4',
+    number: '04',
+    title: 'Database Management Systems',
+    shortTitle: 'DBMS & SQL',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'Very High Yield · 9–11 Qs',
+    officialTopics: [
+      'SQL Queries (SELECT, INSERT, UPDATE, DELETE), DDL/DML/DCL/TCL',
+      'Relational Algebra & Normalization (1NF, 2NF, 3NF, BCNF)',
+      'ER Models, Schemas, Keys, Integrity Constraints, ACID, Concurrency & Recovery',
+    ],
+    summary: 'SQL commands, normal forms, relational algebra, keys, ACID, and 2PL recovery.',
+  },
+  {
+    id: 'unit-5',
+    number: '05',
+    title: 'Networking & Internet',
+    shortTitle: 'Networking',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'Very High Yield · 9–11 Qs',
+    officialTopics: [
+      'LAN, WAN, MAN, IPv4/IPv6, Subnetting, Routers, Switches, Hubs',
+      'Protocols: TCP/IP, HTTP, HTTPS, FTP, SMTP, DNS, DHCP',
+      'OSI 7-Layer Model & Wireless Networks (Wi-Fi, Bluetooth, 4G, 5G)',
+    ],
+    summary: 'OSI layers, port numbers, IPv4 classes/subnetting, routing devices, and wireless.',
+  },
+  {
+    id: 'unit-6',
+    number: '06',
+    title: 'Cyber Security Basics',
+    shortTitle: 'Cyber Security',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'Moderate · 6–7 Qs',
+    officialTopics: [
+      'Malware (Viruses, Trojans, Worms), Phishing, DoS/DDoS Attacks',
+      'Encryption, Firewalls, Antivirus & Secure Programming',
+      'Digital Certificates, SSL/TLS, PKI & Hashing (MD5, SHA)',
+    ],
+    summary: 'Threat taxonomy, symmetric/asymmetric cryptography, SSL/TLS, PKI, and hashing.',
+  },
+  {
+    id: 'unit-7',
+    number: '07',
+    title: 'Programming Fundamentals',
+    shortTitle: 'Programming & OOP',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'High Yield · 8–10 Qs',
+    officialTopics: [
+      'C, C++, Python & Java Fundamentals',
+      'Variables, Data Types, Operators, Control Structures & Functions',
+      'OOP: Classes, Objects, Inheritance, Polymorphism, Encapsulation',
+    ],
+    summary: 'Syntax, pointers, storage classes, code output tracing, and the 4 pillars of OOP.',
+  },
+  {
+    id: 'unit-8',
+    number: '08',
+    title: 'Software Engineering',
+    shortTitle: 'Software Engg.',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'Moderate · 5–6 Qs',
+    officialTopics: [
+      'SDLC Phases: Planning, Design, Coding, Testing, Maintenance',
+      'Agile vs Waterfall Models & Real-World Applications',
+      'Testing: Unit, Integration, System, Black-Box vs White-Box',
+    ],
+    summary: 'SDLC lifecycle stages, Agile Scrum vs Waterfall, and software testing levels.',
+  },
+  {
+    id: 'unit-9',
+    number: '09',
+    title: 'Web Development Basics',
+    shortTitle: 'Web Dev',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'Moderate · 5–6 Qs',
+    officialTopics: [
+      'HTML5 Structure, CSS Styling, Box Model & Layout (Flexbox/Grid)',
+      'JavaScript: Client-Side Scripting, Event Handling & DOM Manipulation',
+      'Databases: MySQL vs MongoDB',
+    ],
+    summary: 'Semantic HTML, CSS specificity/layouts, JS DOM events, and SQL vs NoSQL.',
+  },
+  {
+    id: 'unit-10',
+    number: '10',
+    title: 'Software & Hardware Lab Tools',
+    shortTitle: 'Lab Tools & Office',
+    category: 'Technical (CSE/IT)',
+    examWeight: 'High Yield · 8–10 Qs',
+    officialTopics: [
+      'MS Office Suite: Word, Excel Formulas, PowerPoint',
+      'Linux/Windows CLI & Scripting (Bash, Batch)',
+      'Computer Maintenance, OS/Driver Install, Router Setup, Peripherals & Coding',
+    ],
+    summary: 'Practical lab assistant mastery: MS Office, CLI commands, BIOS/BSOD, printers, and cabling.',
+  },
+  {
+    id: 'unit-11',
+    number: '11',
+    title: 'General Studies, Bihar GK & Aptitude',
+    shortTitle: 'GS & Bihar GK',
+    category: 'General Studies',
+    examWeight: 'Part B · ~25 Qs',
+    officialTopics: [
+      'Bihar History, Geography, Rivers, Census & Administrative Facts',
+      'Indian Polity, Constitution, History & General Science',
+      'Quantitative Aptitude & Logical Reasoning',
+    ],
+    summary: 'Essential non-technical scoring section for Bihar state technical CBT exams.',
+  },
+];
+
+export const STUDY_PLAN_WEEKS: StudyWeek[] = [
+  {
+    week: 1,
+    title: 'Foundations: Hardware, Number Systems & OS',
+    focusUnits: ['unit-1', 'unit-2'],
+    dailyTarget: '4.5 hrs/day · 40 MCQs/day',
+    tasks: [
+      { id: 'w1-t1', label: 'Complete Unit 01 Notes (CPU, RAM/ROM, SSD/HDD, Number Systems)' },
+      { id: 'w1-t2', label: 'Practice 15 Binary/Octal/Hex conversions in Lab Tools' },
+      { id: 'w1-t3', label: 'Complete Unit 02 Notes (Scheduling, Deadlocks, Paging, Virtual Memory)' },
+      { id: 'w1-t4', label: 'Drill Core Theory + at least 150 MCQs each in Units 01 & 02 and clear Sectional CBT 01–02' },
+    ],
+  },
+  {
+    week: 2,
+    title: 'Core Computing: DSA & Programming / OOP',
+    focusUnits: ['unit-3', 'unit-7'],
+    dailyTarget: '4.5 hrs/day · 45 MCQs/day',
+    tasks: [
+      { id: 'w2-t1', label: 'Master Unit 03 Notes (Stacks, Queues, Trees, Graphs, Sorting & Big-O)' },
+      { id: 'w2-t2', label: 'Complete Unit 07 Notes (C/C++/Java/Python, Operators, Pointers, OOP)' },
+      { id: 'w2-t3', label: 'Drill Big-O Flashcards until instant recall' },
+      { id: 'w2-t4', label: 'Solve all MCQs for Units 03 & 07 and clear wrong answers' },
+    ],
+  },
+  {
+    week: 3,
+    title: 'Data & Web: DBMS, SQL & Web Technologies',
+    focusUnits: ['unit-4', 'unit-9'],
+    dailyTarget: '4.5 hrs/day · 45 MCQs/day',
+    tasks: [
+      { id: 'w3-t1', label: 'Master Unit 04 Notes (SQL, Relational Algebra, 1NF–BCNF, ACID & 2PL)' },
+      { id: 'w3-t2', label: 'Complete Unit 09 Notes (HTML5, CSS Box Model, JS DOM, MySQL vs MongoDB)' },
+      { id: 'w3-t3', label: 'Solve all MCQs for Units 04 & 09 and bookmark tricky normalization Qs' },
+    ],
+  },
+  {
+    week: 4,
+    title: 'Connectivity & Defense: Networking & Cyber Security',
+    focusUnits: ['unit-5', 'unit-6'],
+    dailyTarget: '5 hrs/day · 50 MCQs/day',
+    tasks: [
+      { id: 'w4-t1', label: 'Master Unit 05 Notes (OSI 7 Layers, TCP/UDP Ports, IPv4/Subnetting, Wireless)' },
+      { id: 'w4-t2', label: 'Practice CIDR Subnetting Calculator across /24 to /30 masks' },
+      { id: 'w4-t3', label: 'Complete Unit 06 Notes (Malware, Encryption, SSL/TLS, PKI, MD5/SHA)' },
+      { id: 'w4-t4', label: 'Solve all MCQs for Units 05 & 06 + drill Port & OSI Flashcards' },
+    ],
+  },
+  {
+    week: 5,
+    title: 'Engineering & Practical Lab Mastery',
+    focusUnits: ['unit-8', 'unit-10'],
+    dailyTarget: '4.5 hrs/day · 50 MCQs/day',
+    tasks: [
+      { id: 'w5-t1', label: 'Complete Unit 08 Notes (SDLC, Agile vs Waterfall, Testing Levels)' },
+      { id: 'w5-t2', label: 'Master Unit 10 Notes (MS Word/Excel/PPT, Linux/Win CLI, BIOS, Printers)' },
+      { id: 'w5-t3', label: 'Memorize CLI & MS Office Shortcut Flashcards' },
+      { id: 'w5-t4', label: 'Solve all MCQs for Units 08 & 10 with >85% accuracy' },
+    ],
+  },
+  {
+    week: 6,
+    title: 'General Studies, Bihar GK & Error Notebook Audit',
+    focusUnits: ['unit-11'],
+    dailyTarget: '4.5 hrs/day · 50 MCQs/day',
+    tasks: [
+      { id: 'w6-t1', label: 'Complete Unit 11 Notes (Bihar GK, Indian Polity/History, Aptitude/Reasoning)' },
+      { id: 'w6-t2', label: 'Solve all Unit 11 General Studies MCQs' },
+      { id: 'w6-t3', label: 'Clear every single question currently inside your Error Notebook' },
+    ],
+  },
+  {
+    week: 7,
+    title: 'Full-Length CBT Simulation (Phase 1)',
+    focusUnits: ['unit-1', 'unit-2', 'unit-3', 'unit-4', 'unit-5'],
+    dailyTarget: '1 Mock every alternate day + Error Analysis',
+    tasks: [
+      { id: 'w7-t1', label: 'Attempt Full CBT Mocks #1 to #5 (100 Qs, 120 mins each) under strict exam conditions' },
+      { id: 'w7-t2', label: 'Analyze unit-wise breakdown and run 50-Q Sectional CBT on lowest 2 scoring units' },
+      { id: 'w7-t3', label: 'Attempt Full CBT Mocks #6 to #8 and push score consistently above 78+ raw marks' },
+    ],
+  },
+  {
+    week: 8,
+    title: 'Final Hardcore Sprint & Rapid Recall',
+    focusUnits: ['unit-6', 'unit-7', 'unit-8', 'unit-9', 'unit-10', 'unit-11'],
+    dailyTarget: 'Daily Revision + Final Mocks',
+    tasks: [
+      { id: 'w8-t1', label: 'Attempt Full CBT Mocks #9–#10 + CSE Technical Marathons (#11–#12)' },
+      { id: 'w8-t2', label: 'Run through all 5 Flashcard Decks (Ports, OSI, Big-O, CLI, Shortcuts)' },
+      { id: 'w8-t3', label: 'Re-drill all Bookmarked & Error Notebook questions to 0 mistakes' },
+    ],
+  },
+];
